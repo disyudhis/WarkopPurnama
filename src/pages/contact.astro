@@ -1,0 +1,51 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navigation from "../components/Navigation.astro";
+import "../styles/global.css";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout>
+    <Navigation currentPage="contact" />
+
+    <section class="relative min-h-screen pt-20 text-white font-serif">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="/media/IMG_3605_1.png" alt="Background" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-coklattua to-transparent"></div>
+        </div>
+    </section>
+    <section class="bg-coklattua text-white">
+        <div class="relative z-10 flex items-center min-h-screen">
+            <div class="max-w-6xl mx-auto px-4 py-20">
+                <div class="text-center">
+                    <!-- Page Title -->
+                    <div class="flex items-center justify-center mb-16">
+                        <div class="flex-grow h-px bg-coklatmuda"></div>
+                        <h2 class="mx-4 text-2xl md:text-6xl font-serif font-bold text-coklatmuda whitespace-nowrap">
+                            Contact Us
+                        </h2>
+                        <div class="flex-grow h-px bg-coklatmuda"></div>
+                    </div>
+
+                    <h2 class="text-3xl md:text-4xl font-serif text-coklatmuda mb-8">
+                        Ada Pertanyaan? Kami Siap Membantu!
+                    </h2>
+
+                    <p id="hero-section" class="text-xl text-coklatmuda leading-relaxed mb-12 max-w-3xl mx-auto">
+                        Butuh info soal menu, pemesanan, atau pertanyaan lainnya? Jangan ragu untuk menghubungi kami.
+                        Kami senang mendengarnya!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <Footer></Footer>
+</Layout>
+
+<style>
+    #hero-section {
+        font-family: "Open Sans", sans-serif;
+    }
+</style>

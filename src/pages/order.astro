@@ -1,0 +1,67 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navigation from "../components/Navigation.astro";
+import "../styles/global.css";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout>
+    <Navigation currentPage="order" />
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen pt-20 text-white font-serif">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="/media/IMG_4144_1.png" alt="Background" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-coklattua to-transparent"></div>
+        </div>
+    </section>
+    <section class="bg-coklattua text-white pb-20">
+        <div class="relative z-10 flex items-center min-h-screen">
+            <div class="max-w-6xl mx-auto px-4 py-20">
+                <div class="text-center">
+                    <!-- Page Title -->
+                    <div class="flex items-center justify-center mb-16">
+                        <div class="flex-grow h-px bg-coklatmuda"></div>
+                        <h2 class="mx-4 text-2xl md:text-6xl font-serif font-bold text-coklatmuda whitespace-nowrap">
+                            Online Order
+                        </h2>
+                        <div class="flex-grow h-px bg-coklatmuda"></div>
+                    </div>
+
+                    <h2 class="text-3xl md:text-4xl font-serif text-coklatmuda mb-8">
+                        Ngopi di Rumah, Serasa di Purnama
+                    </h2>
+
+                    <p id="hero-section" class="text-xl text-coklatmuda leading-relaxed mb-12 max-w-3xl mx-auto">
+                        Mau santai sore atau ngobrol bareng keluarga cukup order online.
+                        Cita rasa klasiknya tetap sama, tempatnya aja yang beda.
+                    </p>
+
+                    <!-- Order Buttons -->
+                    <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+                        <!-- GoFood Button -->
+                        <a href="#"
+                            class="bg-coklatmuda hover:bg-white text-coklattua px-12 py-4 rounded-lg font-bold text-lg transition-all transform hover:scale-105 shadow-lg">
+                            <img src="/media/Group.png" alt="gofood" class="h-8">
+                        </a>
+
+                        <!-- GrabFood Button -->
+                        <a href="#"
+                            class="bg-coklatmuda hover:bg-white text-coklattua px-12 py-4 rounded-lg font-bold text-lg transition-all transform hover:scale-105 shadow-lg">
+                            <img src="/media/Group (1).png" alt="grabfood" class="h-8">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <Footer></Footer>
+</Layout>
+
+<style>
+    #hero-section {
+        font-family: "Open Sans", sans-serif;
+    }
+</style>

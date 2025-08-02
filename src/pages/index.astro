@@ -1,0 +1,133 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Footer from "../components/Footer.astro";
+import Navigation from "../components/Navigation.astro";
+import "../styles/global.css";
+
+// index.astro
+---
+
+<Layout>
+
+    <Navigation currentPage="home" />
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen text-white overflow-hidden bg-[#5c3a2e]">
+        <!-- Background gambar dengan gradient dari kiri ke kanan -->
+        <div class="absolute inset-0 z-0 bg-cover bg-center"
+            style="background-image: linear-gradient(to right, #5C4033 35%, rgba(92, 58, 46, 0.6) 60%, rgba(92, 58, 46, 0.2) 80%, rgba(92, 58, 46, 0) 100%), url('/media/IMG_3596_1.png');">
+        </div>
+
+        <!-- Konten utama -->
+        <div class="relative z-10 flex items-center min-h-screen bg-transparent">
+            <div class="max-w-6xl mx-auto px-4 py-20">
+                <div class="md:w-3/6">
+                    <h1 class="font-serif text-4xl md:text-5xl font-bold mb-6 text-[#f3e2ca]">
+                        Warung Kopi Purnama
+                    </h1>
+
+                    <p id="hero-text" class="text-base md:text-lg leading-relaxed text-coklatmuda mb-10">
+                        Warung Kopi Purnama bukan sekadar tempat ngopi, tapi sudah jadi bagian dari sejarah dan budaya
+                        Kota Bandung. Berdiri sejak tahun 1930 dan masih eksis sampai sekarang, Purnama dikenal sebagai
+                        kedai kopi tertua di kota ini. Dari awal, tempat ini punya filosofi yang cukup dalam
+                        terinspirasi dari bulan purnama yang paling terang, bulat, dan sempurna. Filosofi itu mereka
+                        bawa dalam setiap rasa, suasana, dan pelayanan.
+                    </p>
+
+                    <a href="/menu"
+                        class="inline-block bg-[#f3e2ca] text-[#5c3a2e] font-semibold text-lg px-6 py-3 rounded-lg shadow hover:bg-black hover:text-white hover:outline-white hover:outline-2 transition-all">
+                        Menu
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="py-20 bg-coklattua">
+        <div id="profile-section" class="max-w-3xl mx-auto px-4">
+            <div class="flex items-center justify-center mb-16">
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+                <h2 class="mx-4 text-2xl md:text-3xl font-serif font-bold text-coklatmuda whitespace-nowrap">
+                    Profile
+                </h2>
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+            </div>
+
+            <!-- Foto besar -->
+            <div class="mb-10">
+                <img src="/media/IMG_3833_1.png" alt="Foto Sejarah" class="rounded-lg shadow-lg w-full object-cover" />
+            </div>
+
+            <!-- Paragraf pertama -->
+            <p class="text-coklatmuda text-base md:text-lg leading-relaxed mb-10">
+                Warung Kopi Purnama pertama kali beroperasi pada 1930 dan tetap bertahan hingga saat ini. Selama 95
+                tahun, kedai kopi ini telah dipegang oleh empat generasi dan melewati beberapa zaman. Namun, hampir tak
+                ada yang berubah dalam kurun waktu tersebut. Pemiliknya masih memakai resep keluarga serta tetap memilih
+                menu tambahan yang tidak terlalu modern. Pengunjung juga masih bisa melihat interior ruangan bagian
+                depan yang bergaya Belanda-Cina, sama seperti dulu.
+            </p>
+
+            <!-- Foto papan nama tua -->
+            <div class="mb-10">
+                <img src="/media/image_2.png" alt="Papan Nama Lama" class="rounded-lg shadow-lg w-full object-cover" />
+            </div>
+
+            <!-- Paragraf kedua -->
+            <p class="text-coklatmuda text-base md:text-lg leading-relaxed">
+                Kedai kopi tertua di Bandung ini pertama kali dibangun oleh pria keturunan Cina bernama Jong A Tong yang
+                menikah dengan perempuan dari Medan. Ia sebelumnya menetap di Medan dan membuka usaha di Kota Ketua.
+                Lalu, ia pindah ke Tangerang sampai akhirnya 1927 menetap di Kota Kembang. Di kota ini, ia membuka
+                warung kopi sederhana yang awalnya bernama Tjhiang Shong She yang berarti Silakan Mencoba. Warung kopi
+                itu juga menjadi tempat tinggal keluarganya.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Founder Section -->
+    <section class="py-20 bg-coklattua" id="founder">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-center mb-16">
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+                <h2 class="mx-4 text-2xl md:text-3xl font-serif font-bold text-coklatmuda whitespace-nowrap">
+                    Founder's
+                </h2>
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Jong A Tiong -->
+                <div class="text-center">
+                    <img src="/media/image_1.png" alt="pendiri">
+                    <h3 class="text-xl font-semibold text-amber-100 mb-2 mt-5">Pendiri</h3>
+                </div>
+
+                <!-- Jong Kok Lian -->
+                <div class="text-center">
+                    <img src="/media/image_3.png" alt="Jong Kie Lian">
+                    <h3 class="text-xl font-semibold text-amber-100 mb-2 mt-5">Jong Kie Lian</h3>
+                    <p class="text-coklatmuda text-sm">Generasi Kedua</p>
+                </div>
+
+                <!-- Jong Fie Jung -->
+                <div class="text-center">
+                    <img src="/media/image_4.png" alt="Jong fie jung">
+                    <h3 class="text-xl font-semibold text-amber-100 mb-2 mt-5">Jong Fie Jung</h3>
+                    <p class="text-coklatmuda text-sm">Generasi Ketiga</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+	 <Footer />
+</Layout>
+
+
+<style>
+    #hero-text,
+    #profile-section {
+        font-family: "Open Sans", sans-serif;
+    }
+</style>

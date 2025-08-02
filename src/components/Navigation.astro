@@ -1,0 +1,77 @@
+---
+// src/components/Navbar.astro
+import "../styles/global.css";
+
+export interface Props {
+  currentPage?: string;
+}
+
+const { currentPage = '' } = Astro.props;
+
+const isActive = (page: string) => currentPage === page || (page === 'home' && currentPage === '');
+---
+<nav class="bg-coklatmuda text-black fixed w-full top-0 z-50 backdrop-blur-sm shadow-md font-serif">
+    <div class="max-w-6xl mx-auto px-4 py-1">
+        <div class="flex justify-between items-center">
+            <!-- Logo -->
+            <a href="/" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
+                <img src="/media/Rectangle.png" alt="Logo" class="h-20 w-auto" />
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-10">
+                {[
+                { href: "/", label: "Profile", key: "home" },
+                { href: "/menu", label: "Menu", key: "menu" },
+                { href: "/gallery", label: "Gallery", key: "gallery" },
+                { href: "/order", label: "Order", key: "order" },
+                { href: "/contact", label: "Contact", key: "contact" },
+                ].map(({ href, label, key }) => (
+                <a href={href} class={`transition-all duration-200 ease-in-out px-4 py-2 ${isActive(key)
+                    ? 'text-coklattua font-bold text-lg'
+                    : 'text-black font-medium text-base hover:bg-black hover:text-coklatmuda hover:outline hover:outline-coklatmuda hover:rounded-lg'
+                    } `}>
+                    {label}
+                </a>
+
+
+                ))}
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-black hover:text-coklattua transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden mt-3 border-t border-coklattua pt-3">
+            <div class="flex flex-col gap-3">
+                {[
+                { href: "/", label: "Profile", key: "home" },
+                { href: "/menu", label: "Menu", key: "menu" },
+                { href: "/gallery", label: "Gallery", key: "gallery" },
+                { href: "/order", label: "Order", key: "order" },
+                { href: "/contact", label: "Contact", key: "contact" },
+                ].map(({ href, label, key }) => (
+                <a href={href} class={`transition-all duration-200 ease-in-out px-4 py-2 ${isActive(key)
+                    ? 'text-coklattua font-bold text-lg'
+                    : 'text-black font-medium text-base hover:bg-black hover:text-coklatmuda hover:outline hover:outline-coklatmuda hover:rounded-lg'
+                    } `}>
+                    {label}
+                </a>
+                ))}
+            </div>
+        </div>
+    </div>
+</nav>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        toggle?.addEventListener('click', () => menu?.classList.toggle('hidden'));
+    });
+</script>

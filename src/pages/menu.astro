@@ -1,0 +1,193 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navigation from "../components/Navigation.astro";
+import "../styles/global.css";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout>
+    <Navigation currentPage="menu" />
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen pt-20 text-white font-serif">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="/media/IMG_4197_1.png" alt="Background" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-coklattua to-transparent">
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-coklattua text-white pb-20" id="main-course">
+        <div class="relative z-10 max-w-6xl mx-auto px-4">
+            <!-- Title -->
+            <div class="text-center mb-20">
+                <h1 class="text-5xl md:text-verybig font-bold drop-shadow-lg">
+                    ADA RASA DIBALIK CERITA
+                </h1>
+            </div>
+
+            <!-- Featured Items -->
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Roti Selai Srikaya -->
+                <div>
+                    <div class="bg-coklatmuda bg-opacity-90 rounded-lg overflow-hidden shadow-lg text-coklattua">
+                        <img src="/media/IMG_3829.png" alt="Roti Selai Srikaya" class="w-full object-cover" />
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-center">
+                                Roti Selai Srikaya
+                            </h3>
+                        </div>
+                    </div>
+                    <p id="hero-section" class="text-coklatmuda py-5 text-center">
+                        Roti Selai Srikaya (Homemade) Menu paling ikonik yang dibuat dari
+                        resep turun-temurun sejak 1930, dengan tekstur lembut dan rasa manis
+                        alami dari srikaya rumahan.
+                    </p>
+                </div>
+
+                <!-- Kopi Tubruk -->
+                <div>
+                    <div class="bg-coklatmuda bg-opacity-90 rounded-lg overflow-hidden shadow-lg text-coklattua">
+                        <img src="/media/IMG_3823.png" alt="Kopi Tubruk" class="w-full object-cover" />
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-center">Kopi Tubruk</h3>
+                        </div>
+                    </div>
+                    <p id="hero-section" class="text-coklatmuda py-5 text-center">
+                        Kopi hitam khas yang diseduh langsung tanpa mesin, memberikan rasa
+                        kuat, pekat, dan aroma khas yang sulit ditiru coffee shop modern.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Section -->
+    <!-- Carousel Section: Food -->
+    <section class="py-20 bg-coklattua" id="food">
+        <div class="max-w-6xl mx-auto px-4">
+            <!-- Section Title -->
+            <div class="flex items-center justify-center mb-10">
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+                <h2 class="mx-4 text-2xl md:text-3xl font-serif font-bold text-coklatmuda whitespace-nowrap">
+                    Food
+                </h2>
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+            </div>
+
+            <!-- Carousel -->
+            <div id="food-carousel"
+                class="max-w-full md:max-w-[1200px]  mx-auto flex overflow-x-auto snap-x snap-mandatory gap-6 md:gap-12 pb-6 px-2 scroll-smooth">
+                <!-- Nasi Goreng -->
+                <div
+                    class="carousel-item snap-center shrink-0 transition-transform duration-300 min-w-[220px] bg-coklatmuda rounded-lg shadow-lg overflow-hidden scale-100 opacity-80">
+                    <img src="/media/IMG_3554.png" alt="Nasi Goreng" class="w-full h-40 md:h-100 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-amber-900">Nasi Goreng</h3>
+                    </div>
+                </div>
+
+                <!-- Roti Selai Srikaya -->
+                <div
+                    class="carousel-item snap-center shrink-0 transition-transform duration-300 min-w-[220px] bg-coklatmuda rounded-lg shadow-lg overflow-hidden scale-100 opacity-80">
+                    <img src="/media/IMG_3829.png" alt="Roti Selai Srikaya" class="w-full h-40 md:h-100 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-amber-900">Roti Selai Srikaya</h3>
+                    </div>
+                </div>
+
+                <!-- Pisang Goreng Coklat -->
+                <div
+                    class="carousel-item snap-center shrink-0 transition-transform duration-300 min-w-[220px] bg-coklatmuda rounded-lg shadow-lg overflow-hidden scale-100 opacity-80">
+                    <img src="/media/IMG_3541.png" alt="Pisang Goreng Coklat" class="w-full h-40 md:h-100 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-amber-900">Pisang Goreng Coklat</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section: Beverages -->
+    <section class="py-20 bg-coklattua" id="beverages">
+        <div class="max-w-6xl mx-auto px-4">
+            <!-- Section Title -->
+            <div class="flex items-center justify-center mb-10">
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+                <h2 class="mx-4 text-2xl md:text-3xl font-serif font-bold text-coklatmuda whitespace-nowrap">
+                    Beverages
+                </h2>
+                <div class="flex-grow h-px bg-coklatmuda"></div>
+            </div>
+
+            <!-- Carousel -->
+            <div id="beverage-carousel"
+                class="flex overflow-x-auto snap-x snap-mandatory gap-6 md:gap-12 pb-6 px-2 scroll-smooth">
+                <!-- Es Kopi Susu -->
+                <div
+                    class="carousel-item snap-center shrink-0 transition-transform duration-300 min-w-[220px] bg-coklatmuda rounded-lg shadow-lg overflow-hidden scale-100 opacity-80">
+                    <img src="/media/IMG_3560.png" alt="Es Kopi Susu" class="w-full h-40 md:h-100 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-amber-900">Es Kopi Susu</h3>
+                    </div>
+                </div>
+
+                <!-- Kopi Tubruk -->
+                <div
+                    class="carousel-item snap-center shrink-0 transition-transform duration-300 min-w-[220px] bg-coklatmuda rounded-lg shadow-lg overflow-hidden scale-100 opacity-80">
+                    <img src="/media/IMG_3823.png" alt="Kopi Tubruk" class="w-full h-40 md:h-100 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="text-xl font-bold text-amber-900">Kopi Tubruk</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <Footer />
+
+    <script is:inline>
+        function setupCarouselScaling(carouselId) {
+            const container = document.getElementById(carouselId);
+            const items = container.querySelectorAll('.carousel-item');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('scale-105');
+                        entry.target.classList.remove('opacity-80');
+                    } else {
+                        entry.target.classList.remove('scale-105');
+                        entry.target.classList.add('opacity-80');
+                    }
+                });
+            }, {
+                root: container,
+                threshold: 0.6,
+            });
+
+            items.forEach((item) => observer.observe(item));
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            setupCarouselScaling('food-carousel');
+            setupCarouselScaling('beverage-carousel');
+        });
+    </script>
+
+</Layout>
+
+<style>
+    #hero-section {
+        font-family: "Open Sans", sans-serif;
+    }
+
+
+    #food-carousel,
+    #beverage-carousel {
+        scroll-snap-type: x mandatory;
+    }
+</style>
